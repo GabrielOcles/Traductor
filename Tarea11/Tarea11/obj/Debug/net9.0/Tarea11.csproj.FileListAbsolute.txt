@@ -1,0 +1,14 @@
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\bin\Debug\net9.0\Tarea11.exe
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\bin\Debug\net9.0\Tarea11.deps.json
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\bin\Debug\net9.0\Tarea11.runtimeconfig.json
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\bin\Debug\net9.0\Tarea11.dll
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\bin\Debug\net9.0\Tarea11.pdb
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\Tarea11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\Tarea11.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\Tarea11.AssemblyInfo.cs
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\Tarea11.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\Tarea11.dll
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\refint\Tarea11.dll
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\Tarea11.pdb
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\Tarea11.genruntimeconfig.cache
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea11\Tarea11\obj\Debug\net9.0\ref\Tarea11.dll
